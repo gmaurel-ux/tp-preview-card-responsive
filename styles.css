@@ -1,0 +1,99 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Spartan:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Spartan:wght@100..900&family=Lexend+Deca:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+main {
+	display: flex;
+	flex-direction: column;
+}
+.Sedans-group {
+	display: flex;
+	flex-direction: column;
+	background-color: #e28625;
+	padding: 15px;
+    gap: 10px;
+}
+.circle-color1 {
+	position: relative;
+	width: 50px;
+	height: 50px;
+	background-color: #b46b1e;
+    border-radius: 999999px;
+}
+.car-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+}
+.SUVS-group {
+	display: flex;
+	flex-direction: column;
+	background-color: #006971;
+	padding: 15px;
+    gap: 10px;
+}
+.circle-color2 {
+	position: relative;
+	width: 50px;
+	height: 50px;
+	background-color: #00545a;
+    border-radius: 999999999px;
+}
+.Luxury-group {
+	display: flex;
+	flex-direction: column;
+	background-color: #004140;
+	padding: 15px;
+    gap: 10px;
+}
+.circle-color3 {
+	position: relative;
+	width: 50px;
+	height: 50px;
+	background-color: #003433;
+    border-radius: 999999999px;
+}
+.group-text {
+    color: #FFFFFF;
+}
+h1 {
+    font-family: Big Shoulders;
+}
+span {
+    font-family: Lexend Deca;
+}
+.group-text-s {
+	display: flex;
+	flex-direction: column;
+}
+button {
+    background-color: #f2f2f2;
+    border-radius: 10000000000000000000000000000px;
+    border: none;
+    font-size: 1.5rem;
+    margin: 30px;
+    padding: 15px;
+    width: 20%;
+    font-family: "Lexend Decas";
+}
+button:hover {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    cursor: pointer;
+}
+.color1 {
+    color: hsla(31, 77%, 52%, 1);
+}
+.color2 {
+    color: hsla(184, 100%, 22%, 1);
+}
+.color3 {
+    color: hsla(179, 100%, 13%, 1);
+}
+@media screen and (min-with: 1008px) {
+    main {
+        flex-direction: row;
+    }
+}
